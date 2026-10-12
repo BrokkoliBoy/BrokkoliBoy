@@ -1,12 +1,21 @@
 ## Hi there 👋
 
-My name is Chris and I am a full time Unity developer. I've been working and developing a medical VR app at living brain since 2020. From early 2025 to September 2026 I have taken the role of head of development and lead programmer.
+My name is Chris and I am a Unity developer.
 
-I like programming. Be it with my old love Unity3D, Unreal (new interest), Android Studio, learning and playing around with Claude or program fancy remote controlls for my brothers Ardiuno, I'm in for it all!
+From January 2020 to August 2026 I worked at living brain GmbH on teora mind, a medical VR app. I started as an intern and ended as Head of Development. You can read about my work there in my [living brain case study](https://github.com/BrokkoliBoy/Living-Brain).
 
-I've just learned how to properly utilize AI for project workflows and I am now continuing to utilize AI for my programming workflows.
+I like programming. Be it with my old love Unity, with Unreal as a new interest, with Android Studio, while playing around with Claude, or when coding a fun Arduino gadget my brother came up with, I'm in for it all!
 
-Also, I am currently in the process of polishing my portfolio and uploading a bunch of my past personal projects here on GitHub. First one up: [Pocket Healer](https://github.com/BrokkoliBoy/PocketHealer), a small WoW Priest-inspired healing simulation. More to come.
+Over the last months I learned how to use AI properly in my project workflows, and I keep using it in my programming work.
+
+I am in the process of polishing my portfolio and uploading past personal projects here. So far:
+
+- [Living Brain](https://github.com/BrokkoliBoy/Living-Brain): a case study of my professional work
+- [Pocket Healer](https://github.com/BrokkoliBoy/PocketHealer): a small healing simulation inspired by the WoW Priest
+
+More to come.
+
+I am open to new opportunities.
 
 <!--
 **Chris/Chris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
