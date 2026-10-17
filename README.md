@@ -12,6 +12,7 @@ I am in the process of polishing my portfolio and uploading past personal projec
 
 - [Living Brain](https://github.com/BrokkoliBoy/Living-Brain): a case study of my professional work
 - [Pocket Healer](https://github.com/BrokkoliBoy/PocketHealer): a small healing simulation inspired by the WoW Priest
+- [Conway's Game of Life](https://github.com/BrokkoliBoy/ConwaysGameOfLife): a weekend implementation of the classic cellular automaton
 
 More to come.
 
