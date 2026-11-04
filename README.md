@@ -2,9 +2,11 @@
 
 My name is Chris and I am a Unity developer.
 
-From January 2020 to August 2026 I worked at living brain GmbH on teora mind, a medical VR app. I started as an intern and ended as Head of Development. You can read about my work there in my [living brain case study](https://github.com/BrokkoliBoy/Living-Brain).
+From January 2020 to August 2026 I worked at living brain GmbH on teora mind, a medical VR app. I started as a programming intern and ended as Head of Development. You can read about my work there in my [living brain case study](https://github.com/BrokkoliBoy/Living-Brain).
 
-I like programming. Be it with my old love Unity, with Unreal as a new interest, with Android Studio, while playing around with Claude, or when coding a fun Arduino gadget my brother came up with, I'm in for it all!
+I like programming. Be it with my old love Unity, while playing around with Claude, or when coding a fun Arduino gadget my brother came up with, I'm in for it all!
+
+Things I work with: Unity and C#, Android with Java and Android Studio, VR with VRTK, Git and Claude.
 
 Over the last months I learned how to use AI properly in my project workflows, and I keep using it in my programming work.
 
