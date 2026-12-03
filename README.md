@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Chris and I am a Unity developer.
+My name is Chris and I am a software developer with a focus on Unity.
 
 From January 2020 to August 2026 I worked at living brain GmbH on teora mind, a medical VR app. I started as a programming intern and ended as Head of Development. You can read about my work there in my [living brain case study](https://github.com/BrokkoliBoy/Living-Brain).
 
